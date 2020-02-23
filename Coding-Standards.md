@@ -1,1 +1,1 @@
-# 
+1. Use camelCase when writing source code like function name or variable name.
