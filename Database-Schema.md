@@ -1,1 +1,1 @@
-[ Database Schema ] (https://github.com/obuidulpias/Online-Mobile-Shopping-system/blob/master/SDS/Database%20Schema.png)
+[ Database Schema ] ![](https://github.com/obuidulpias/Online-Mobile-Shopping-system/blob/master/SDS/Database%20Schema.png)
