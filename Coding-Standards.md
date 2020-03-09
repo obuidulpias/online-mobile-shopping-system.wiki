@@ -2,11 +2,15 @@ A coding standard gives a uniform appearance to the codes written by different e
 It promotes sound programming practices and increases efficiency of the programmers.
 1. Use camelCase when writing source code like function name or variable name.
 
-2.The class namespace declaration must be on the same line as 'php'.
+2.A fully qualified class name has the following form:
 
-3.A class' opening { will be on the following line as under the class name.
+ \<NamespaceName>(\<SubNamespaceNames>)*\<ClassName>
 
-4.Functions and control structures must use Allman style braces.
+3.The class namespace declaration must be on the same line as 'php'.
+
+4.A class' opening { will be on the following line as under the class name.
+
+5.Functions and control structures must use Allman style braces.
 
 For example:
 
