@@ -11,15 +11,15 @@ Here we will mention our standard cdoing style rules:
 
      a} A fully-qualified namespace and class must have the following structure \<Vendor Name>\(<Namespace>\)*<Class Name>
 
-     b}Each namespace must have a "Vendor Name" namespace.
+     b} Each namespace must have a "Vendor Name" namespace.
 
      c} Each namespace may have as many sub-namespaces as it needs.
 
-3.The class namespace declaration must be on the same line as 'php'.
+3. The class namespace declaration must be on the same line as 'php'.
 
-4.A class' opening { will be on the following line as under the class name.
+4. A class' opening { will be on the following line as under the class name.
 
-5.Functions and control structures must use Allman style braces.
+5. Functions and control structures must use Allman style braces.
 
 For example:
 
@@ -32,4 +32,4 @@ while (x == y)
 
 }
 
-5.Indent with tabs, align with spaces.
+6. Indent with tabs, align with spaces.
