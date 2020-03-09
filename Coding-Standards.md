@@ -33,3 +33,9 @@ while (x == y)
 }
 
 6. Indent with tabs, align with spaces.
+
+7. No multi line whitespace around double arrow.
+
+8.   No multi line_whitespace before semicolons 
+
+9. Ordered class elements should be applied.
