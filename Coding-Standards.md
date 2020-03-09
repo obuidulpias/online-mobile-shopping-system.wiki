@@ -1,7 +1,7 @@
 A coding standard gives a uniform appearance to the codes written by different engineers.It improves readability, and maintainability of the code and it reduces complexity also.It helps in code reuse and helps to detect error easily.
 It promotes sound programming practices and increases efficiency of the programmers.
 
-Here we will mention our standard cdoing style rules:
+Here we will mention our standard coding style rules:
 
 1. Use camelCase when writing source code like function name or variable name.
 
@@ -39,3 +39,5 @@ while (x == y)
 8.   No multi line_whitespace before semicolons 
 
 9. Ordered class elements should be applied.
+
+10. Single space after semicolon. 
