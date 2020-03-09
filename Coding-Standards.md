@@ -1,6 +1,5 @@
 A coding standard gives a uniform appearance to the codes written by different engineers.It improves readability, and maintainability of the code and it reduces complexity also.It helps in code reuse and helps to detect error easily.
 It promotes sound programming practices and increases efficiency of the programmers.
-
 1. Use camelCase when writing source code like function name or variable name.
 
 2.The class namespace declaration must be on the same line as 'php'.
