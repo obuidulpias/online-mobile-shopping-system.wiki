@@ -14,7 +14,9 @@ while (x == y)
 
 {
     something();
+
     somethingelse();
+
 }
 
 5.Indent with tabs, align with spaces.
