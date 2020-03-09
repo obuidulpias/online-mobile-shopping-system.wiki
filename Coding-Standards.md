@@ -41,3 +41,15 @@ while (x == y)
 9. Ordered class elements should be applied.
 
 10. Single space after semicolon. 
+
+11. Custom or Package configuration filename must be in snake_case
+
+config/my_configuration.php
+
+12. Model names must be in singular form with its first letter in uppercase.
+
+class Mobile extends Model
+
+{
+
+...
