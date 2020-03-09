@@ -9,7 +9,9 @@ It promotes sound programming practices and increases efficiency of the programm
 4.Functions and control structures must use Allman style braces.
 
 For example:
+
 while (x == y)
+
 {
     something();
     somethingelse();
