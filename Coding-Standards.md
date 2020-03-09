@@ -4,7 +4,7 @@ It promotes sound programming practices and increases efficiency of the programm
 
 2.The class namespace declaration must be on the same line as 'php'.
 
-3.A class' opening { will be on the below line as the class name.
+3.A class' opening { will be on the following line as under the class name.
 
 4.Functions and control structures must use Allman style braces.
 
