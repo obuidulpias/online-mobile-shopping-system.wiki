@@ -9,6 +9,12 @@ Here we will mention our standard cdoing style rules:
 
  \<NamespaceName>(\<SubNamespaceNames>)*\<ClassName>
 
+     a} A fully-qualified namespace and class must have the following structure \<Vendor Name>\(<Namespace>\)*<Class Name>
+
+     b}Each namespace must have a "Vendor Name" namespace.
+
+     c} Each namespace may have as many sub-namespaces as it needs.
+
 3.The class namespace declaration must be on the same line as 'php'.
 
 4.A class' opening { will be on the following line as under the class name.
