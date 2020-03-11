@@ -48,8 +48,16 @@ config/my_configuration.php
 
 12. Model names must be in singular form with its first letter in uppercase.
 
+For example
+
 class Mobile extends Model
 
 {
 
 ...
+
+13.Table names MUST be in plural form and MUST be all lower-case
+
+14.Pivot table names MUST be in singular model names in alphabetical order
+
+15.
